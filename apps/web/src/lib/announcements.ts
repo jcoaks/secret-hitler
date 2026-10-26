@@ -1,6 +1,6 @@
 import type { ChronicleEntry, Party, PlayerId, PlayerView, Policy } from '@sh/engine';
 import { knownRole } from './game';
-import { POLICY_NAME, POWER_NAME } from './text';
+import { POWER_NAME } from './text';
 
 export interface Announcement {
   title: string;
@@ -45,14 +45,15 @@ export function announcementsFor(
       }
       case 'enacted':
         out.push({
-          title: `POLÍTICA ${POLICY_NAME[entry.policy].toUpperCase()} APROBADA`,
+          // The folder reveals which one, as in the original.
+          title: 'POLÍTICA APROBADA',
           text: entry.chaos
             ? 'El pueblo, frustrado, aprueba la primera política del mazo. Se olvidan los límites de mandato.'
             : entry.power
               ? `Poder presidencial: ${POWER_NAME[entry.power]}.`
               : undefined,
           policy: entry.policy,
-          duration: 3500,
+          duration: 5000,
         });
         break;
       case 'veto':

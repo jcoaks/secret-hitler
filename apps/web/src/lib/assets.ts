@@ -21,6 +21,9 @@ import iconJa from '../assets/player-icon-ja.webp';
 import iconLiberal from '../assets/player-icon-liberal.webp';
 import iconNein from '../assets/player-icon-nein.webp';
 import policyFascist from '../assets/policy-fascist.webp';
+import folderBack from '../assets/policy-folder-back.webp';
+import folderCoverBack from '../assets/policy-folder-cover-back.webp';
+import folderCoverFront from '../assets/policy-folder-cover-front.webp';
 import policyLiberal from '../assets/policy-liberal.webp';
 import envelopeBack from '../assets/role-envelope-back.webp';
 import envelopeFront from '../assets/role-envelope-front.webp';
@@ -66,6 +69,7 @@ export const art = {
   boardDraw,
   boardDiscard,
   policy: { liberal: policyLiberal, fascist: policyFascist } satisfies Record<Policy, string>,
+  folder: { back: folderBack, coverFront: folderCoverFront, coverBack: folderCoverBack },
   membership: { liberal: membershipLiberal, fascist: membershipFascist } satisfies Record<
     Party,
     string

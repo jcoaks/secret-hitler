@@ -3,6 +3,7 @@ import type { RoomView } from '@sh/protocol';
 import { AnimatePresence, motion } from 'motion/react';
 import { useEffect } from 'react';
 import { PlayerCard } from '../../components/game/PlayerCard';
+import { PolicyFolder } from '../../components/game/PolicyFolder';
 import { Button } from '../../components/ui/Button';
 import { Dialog } from '../../components/ui/Dialog';
 import {
@@ -75,7 +76,7 @@ export function Announcements({
             {current.title}
           </span>
           {current.policy && (
-            <img src={art.policy[current.policy]} alt="" className="w-[clamp(70px,10vw,110px)]" />
+            <PolicyFolder policy={current.policy} className="h-[clamp(110px,20dvh,180px)]" />
           )}
           {current.text && (
             <span className="max-w-[720px] font-sans text-[clamp(14px,2vw,18px)] font-bold text-text-2">
