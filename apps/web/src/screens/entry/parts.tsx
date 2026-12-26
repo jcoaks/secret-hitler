@@ -12,15 +12,23 @@ export function EntryShell({ children }: { children: ReactNode }) {
     <div className="flex min-h-dvh flex-col">
       <Header />
       <main className="flex flex-1 flex-col items-center gap-8 px-4 py-8 sm:py-12">{children}</main>
-      <footer className="px-4 pb-6 text-center text-[12px] text-text-2">
-        Basado en <em>Secret Hitler</em> de Goat, Wolf &amp; Cabbage (CC BY-NC-SA 4.0) y en{' '}
-        <a
-          href="https://github.com/ShrimpCryptid/Secret-Hitler-Online"
-          className="text-orange-hover"
-        >
-          Secret Hitler Online
-        </a>
-        .
+      <footer className="mx-auto flex max-w-[760px] flex-col gap-2 px-4 pb-6 text-center text-[13px] leading-relaxed text-text-2">
+        <p className="m-0">
+          Basado en el juego de mesa <em>Secret Hitler</em> de Goat, Wolf &amp; Cabbage (CC BY-NC-SA
+          4.0). De{' '}
+          <a
+            href="https://github.com/ShrimpCryptid/Secret-Hitler-Online"
+            className="text-orange-hover"
+          >
+            Secret Hitler Online
+          </a>
+          , de ShrimpCryptid, tomamos los retratos de los jugadores y la estética.
+        </p>
+        <p className="m-0">
+          <a href="https://github.com/jcoaks/secret-hitler" className="text-orange-hover">
+            Ver el código de este juego en GitHub
+          </a>
+        </p>
       </footer>
     </div>
   );
